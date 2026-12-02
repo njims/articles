@@ -102,7 +102,7 @@ GPT-6.2 Astra Max ranked first with self-refine ×16. Across 2,000 private cases
 
 **Shared approach.** Both solvers visit cells that accumulate dirt quickly more often and use simulated annealing to refine a repeating route. The stronger post-contest human solver still changes one contiguous segment per move.
 
-**Likely source of improvement.** GPT-6.2 searches at two scales. It first uses a cheap score estimate to reorder, repeat, or remove whole blocks of a route. It then works on the expanded route, using the exact score to evaluate changes such as moving a detour to a better point in the cycle. This lets it reconsider when entire areas get cleaned.
+**Likely source of improvement.** GPT-6.2 searches at two scales. It first uses a cheap score estimate to reorder, repeat, or remove whole blocks of a route. It then works on the expanded route, using the exact score to evaluate changes such as moving a detour to a better point in the cycle. This lets it reconsider when entire areas get cleaned. On 12 locally generated cases, GPT-6.2’s routes left 4.38% less dirt on average than the stronger post-contest solver’s routes.
 
 **Does AI win?** Yes.
 
