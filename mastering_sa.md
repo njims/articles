@@ -60,7 +60,7 @@ The standard way to manage temperature is an exponential schedule:
 
 $$TEMP = T2 \times \left( \frac{T1}{T2} \right)^r$$
 
-Here, `r` is the fraction of the runtime budget already used (it is `0.0` at the start, `1.0` at the end). We choose T2 (initial, hot temperature) and T1 (final, cold temperature), T2 > T1 > 0. Let $\delta = \text{eval}_{new} - \text{eval}_{current}$. If $\delta \leq 0$, the move is always accepted. Otherwise, it is accepted with probability $e^{-\delta/\text{TEMP}}$.
+Here, `r` is the fraction of the runtime budget already used (it is `0.0` at the start, `1.0` at the end). We choose T2 (initial, hot temperature) and T1 (final, cold temperature), T2 > T1 > 0. Let $`\delta = \text{eval}_{new} - \text{eval}_{current}`$. If $\delta \leq 0$, the move is always accepted. Otherwise, it is accepted with probability $e^{-\delta/\text{TEMP}}$.
 
 I prefer a linear temperature schedule for its simplicity:
 
